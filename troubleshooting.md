@@ -1,21 +1,26 @@
-# Reporte de Problemas
+# Reportar um problema
 
-Se você encontrou um problema no app, siga os passos abaixo para reportá-lo.
+Antes, veja se a resposta já está em [mensagens de erro](https://github.com/Maria-Cacau/.github/wiki/errors).
 
-### 1. Abra uma issue
+## 1. Conte o que aconteceu
 
-Acesse o link abaixo e preencha o formulário com o máximo de detalhes possível — quanto mais contexto, mais rápido o problema é investigado.
+Abra o [formulário de problemas](https://github.com/Maria-Cacau/.github/issues/new?template=bug_report.yml) e preencha. É preciso ter uma conta no GitHub.
 
-👉 [Reportar problema](https://github.com/Maria-Cacau/.github/issues/new?template=bug_report.yml)
+> [!CAUTION]
+> O formulário é **público**: qualquer pessoa na internet consegue ver. Antes de mandar um print, cubra nome, telefone, e-mail e endereço de clientes. **Nunca** envie o arquivo do certificado.
 
+Ajuda muito incluir:
 
-### 2. Notifique a equipe
+- A versão do app, que aparece no canto direito do rodapé
+- A mensagem e o código do erro
+- O que você estava fazendo quando aconteceu
 
-Se precisar chamar alguém, faça isso **depois** de abrir a issue e envie o **card gerado** (link da issue) — não descreva o problema novamente no chat.
+A versão fica aqui:
 
-Isso mantém o histórico centralizado e evita ruído.
+<p align="center">
+    <img width=80% alt="Versão do app no rodapé" src="https://raw.githubusercontent.com/wiki/Maria-Cacau/.github/images/version.png"/>
+</p>
 
+## 2. Avise a equipe
 
-### 3. Prazo de resposta (SLA)
-
-O prazo de análise varia conforme o impacto do problema e será avaliado caso a caso após a abertura da issue.
+Se for urgente, mande o link do que você abriu. Assim a conversa fica num lugar só.

@@ -1,53 +1,37 @@
 # Documentação — MC Consultas
 <p align="center">
-    <img width=97% src="https://raw.githubusercontent.com/Maria-Cacau/.github/main/images/cover.png"/>
+    <img width=97% alt="MC Consultas" src="https://raw.githubusercontent.com/Maria-Cacau/.github/main/images/cover.png"/>
 </p>
 
-> Aqui você encontra tudo que precisa para usar o app: desde a configuração inicial até o passo a passo de cada funcionalidade.
-> Se tiver qualquer dúvida ou problema, as páginas abaixo cobrem os cenários mais comuns.
+Tudo o que você precisa para usar o app: a configuração inicial, o que cada tela faz e o que fazer quando algo dá errado.
 
-- [Configurações iniciais](#configurações-iniciais)
-- [Funcionalidades](#funcionalidades)
-- [Demo](#demo)
-- [Reportar um problema](#reporte-de-problemas)
+> [!NOTE]
+> Esta documentação é da **versão 6**. Está na 5? Veja [como atualizar](https://github.com/Maria-Cacau/.github/wiki/updates).
 
+## Primeira vez no computador
 
-<br/>
+Feito uma única vez por máquina:
 
-## Configurações iniciais
-
-Se é a **primeira vez** que vai usar o app no computador, comece por aqui. São duas etapas rápidas, feitas uma única vez:
-
-| Etapa | |
+| Etapa | O que é |
 |---|---|
-| **1.** [Configurando as credenciais](https://github.com/Maria-Cacau/.github/wiki/credentials-setup) | Autorizar o app a acessar o Google Sheets |
-| **2.** [Configurando a planilha](https://github.com/Maria-Cacau/.github/wiki/sheets-setup) | Indicar qual planilha o app vai usar |
-
-> [!WARNING]
-> A etapa 1 precisa ser feita **antes** da etapa 2.
-
-<br/>
+| **1.** [Instalar o app](https://github.com/Maria-Cacau/.github/wiki/updates#instalar) | Baixar e abrir o instalador |
+| **2.** [Configurar o certificado](https://github.com/Maria-Cacau/.github/wiki/credentials-setup) | Autorizar o app a ler a planilha |
+| **3.** [Conectar a planilha](https://github.com/Maria-Cacau/.github/wiki/sheets-setup) | Dizer ao app qual planilha usar |
 
 ## Funcionalidades
 
-Documentação de cada área do app:
-
-| Funcionalidade | Sobre |
+| Tela | Para que serve |
 |---|---|
-| [Resumo dos Produtos](https://github.com/Maria-Cacau/.github/wiki/feature-products) | Contagem de itens por período, com gráfico e detalhamento por dia e por pedido |
-| [Resumo das Entregas](https://github.com/Maria-Cacau/.github/wiki/feature-deliveries) | Resumo diário dos tipos de entrega, com destaque para pendências de pagamento |
-| [Validação de CPF](https://github.com/Maria-Cacau/.github/wiki/feature-cpf) | Verificar se um CPF é válido |
-
-<br/>
-
-## Demo
+| [Produtos](https://github.com/Maria-Cacau/.github/wiki/feature-products) | Ver quanto de cada produto precisa sair no período, por dia ou por pedido |
+| [Entregas](https://github.com/Maria-Cacau/.github/wiki/feature-deliveries) | Ver as entregas de um dia e quem ainda não terminou de pagar |
+| [Meta](https://github.com/Maria-Cacau/.github/wiki/feature-meta) | Enviar uma venda para a Meta, para ajudar nos anúncios |
+| [Configurações](https://github.com/Maria-Cacau/.github/wiki/settings) | Cuidar das planilhas, do certificado e das atualizações |
 
 <p align="center">
-    <img width=97% src="https://raw.githubusercontent.com/Maria-Cacau/.github/main/images/demo-v4.gif"/>
+    <img width=80% alt="Tela Produtos com o resumo do período" src="https://raw.githubusercontent.com/wiki/Maria-Cacau/.github/images/products-3-result.png"/>
 </p>
 
-<br/>
+## Algo deu errado?
 
-## Reporte de problemas
-> [!NOTE]
-> Caso encontre algum problema, veja o processo de [reportar um problema](https://github.com/Maria-Cacau/.github/wiki/troubleshooting).
+- [Mensagens de erro](https://github.com/Maria-Cacau/.github/wiki/errors): o que cada aviso quer dizer e o que fazer
+- [Reportar um problema](https://github.com/Maria-Cacau/.github/wiki/troubleshooting): quando nada disso resolver
